@@ -16,6 +16,9 @@
  * Model to represent quilt
  */
 export interface Quilt {
+  /**
+   * A ULID
+   */
   id?: string;
   name?: string | null;
   created_at?: string;

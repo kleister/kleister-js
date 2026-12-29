@@ -12,7 +12,16 @@
  * Do not edit the class manually.
  */
 
-export interface AuthVerify {
-  username: string;
-  created_at?: string | null;
+export interface CreateProfileTokenRequest {
+  name: string;
+  scope?: CreateProfileTokenRequestScopeEnum;
+  expires_at?: string;
 }
+
+export const CreateProfileTokenRequestScopeEnum = {
+  Read: "read",
+  Write: "write",
+} as const;
+
+export type CreateProfileTokenRequestScopeEnum =
+  (typeof CreateProfileTokenRequestScopeEnum)[keyof typeof CreateProfileTokenRequestScopeEnum];

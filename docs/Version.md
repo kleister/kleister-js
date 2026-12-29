@@ -6,7 +6,7 @@ Model to represent version
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **string** |  | [optional] [readonly] [default to undefined]
+**id** | **string** | A ULID | [optional] [readonly] [default to undefined]
 **file** | [**VersionFile**](VersionFile.md) |  | [optional] [default to undefined]
 **mod** | [**Mod**](Mod.md) |  | [optional] [default to undefined]
 **name** | **string** |  | [optional] [default to undefined]

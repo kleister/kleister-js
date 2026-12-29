@@ -68,7 +68,7 @@ const { status, data } = await apiInstance.attachBuildToVersion(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -128,7 +128,7 @@ const { status, data } = await apiInstance.attachPackToGroup(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -188,7 +188,7 @@ const { status, data } = await apiInstance.attachPackToUser(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -248,7 +248,7 @@ const { status, data } = await apiInstance.createBuild(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -304,7 +304,7 @@ const { status, data } = await apiInstance.createPack(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -361,7 +361,7 @@ const { status, data } = await apiInstance.deleteBuild(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -422,7 +422,7 @@ const { status, data } = await apiInstance.deleteBuildFromVersion(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -477,7 +477,7 @@ const { status, data } = await apiInstance.deletePack(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -535,7 +535,7 @@ const { status, data } = await apiInstance.deletePackFromGroup(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -594,7 +594,7 @@ const { status, data } = await apiInstance.deletePackFromUser(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -667,7 +667,7 @@ const { status, data } = await apiInstance.listBuildVersions(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -735,7 +735,7 @@ const { status, data } = await apiInstance.listBuilds(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -803,7 +803,7 @@ const { status, data } = await apiInstance.listPackGroups(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -871,7 +871,7 @@ const { status, data } = await apiInstance.listPackUsers(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -936,7 +936,7 @@ const { status, data } = await apiInstance.listPacks(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -992,7 +992,7 @@ const { status, data } = await apiInstance.permitPackGroup(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -1052,7 +1052,7 @@ const { status, data } = await apiInstance.permitPackUser(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -1111,7 +1111,7 @@ const { status, data } = await apiInstance.showBuild(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -1164,7 +1164,7 @@ const { status, data } = await apiInstance.showPack(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -1224,7 +1224,7 @@ const { status, data } = await apiInstance.updateBuild(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -1283,7 +1283,7 @@ const { status, data } = await apiInstance.updatePack(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 

@@ -12,7 +12,13 @@
  * Do not edit the class manually.
  */
 
-export interface AuthToken {
-  token: string;
-  expires_at?: string | null;
+// May contain unused imports in some cases
+// @ts-ignore
+import type { ServiceAccount } from "./service-account";
+
+export interface ListServiceAccounts200Response {
+  total: number;
+  limit: number;
+  offset: number;
+  service_accounts: Array<ServiceAccount>;
 }

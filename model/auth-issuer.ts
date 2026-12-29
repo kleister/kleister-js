@@ -12,7 +12,14 @@
  * Do not edit the class manually.
  */
 
-export interface LoginAuthRequest {
-  username: string;
-  password: string;
+/**
+ * An OpenID Connect issuer a client can sign in at
+ */
+export interface AuthIssuer {
+  name: string;
+  display?: string;
+  icon?: string;
+  issuer: string;
+  client_id: string;
+  scopes?: Array<string>;
 }

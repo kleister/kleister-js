@@ -16,6 +16,9 @@
  * Model to represent fabric
  */
 export interface Fabric {
+  /**
+   * A ULID
+   */
   id?: string;
   name?: string | null;
   created_at?: string;

@@ -23,6 +23,9 @@ import type { VersionFile } from "./version-file";
  * Model to represent version
  */
 export interface Version {
+  /**
+   * A ULID
+   */
   id?: string;
   file?: VersionFile;
   mod?: Mod;

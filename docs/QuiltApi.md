@@ -49,7 +49,7 @@ const { status, data } = await apiInstance.attachQuiltToBuild(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -109,7 +109,7 @@ const { status, data } = await apiInstance.deleteQuiltFromBuild(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -179,7 +179,7 @@ const { status, data } = await apiInstance.listQuiltBuilds(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -232,7 +232,7 @@ const { status, data } = await apiInstance.listQuilts(
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 
@@ -277,7 +277,7 @@ This endpoint does not have any parameters.
 
 ### Authorization
 
-[Basic](../README.md#Basic), [Header](../README.md#Header), [Bearer](../README.md#Bearer)
+[Header](../README.md#Header), [Bearer](../README.md#Bearer)
 
 ### HTTP request headers
 

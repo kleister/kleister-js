@@ -20,6 +20,9 @@ import type { PackAvatar } from "./pack-avatar";
  * Model to represent pack
  */
 export interface Pack {
+  /**
+   * A ULID
+   */
   id?: string;
   avatar?: PackAvatar;
   slug?: string | null;

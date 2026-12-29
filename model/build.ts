@@ -35,6 +35,9 @@ import type { Quilt } from "./quilt";
  * Model to represent build
  */
 export interface Build {
+  /**
+   * A ULID
+   */
   id?: string;
   pack?: Pack;
   minecraft_id?: string | null;

@@ -6,7 +6,7 @@ Model to represent quilt
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **string** |  | [optional] [readonly] [default to undefined]
+**id** | **string** | A ULID | [optional] [readonly] [default to undefined]
 **name** | **string** |  | [optional] [default to undefined]
 **created_at** | **string** |  | [optional] [readonly] [default to undefined]
 **updated_at** | **string** |  | [optional] [readonly] [default to undefined]

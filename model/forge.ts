@@ -16,6 +16,9 @@
  * Model to represent forge
  */
 export interface Forge {
+  /**
+   * A ULID
+   */
   id?: string;
   name?: string | null;
   minecraft?: string | null;
