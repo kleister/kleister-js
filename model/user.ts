@@ -20,6 +20,9 @@ import type { UserAuth } from "./user-auth";
  * Model to represent user
  */
 export interface User {
+  /**
+   * A ULID
+   */
   id?: string;
   username?: string | null;
   password?: string | null;
@@ -28,7 +31,15 @@ export interface User {
   profile?: string | null;
   admin?: boolean | null;
   active?: boolean | null;
+  kind?: UserKindEnum;
   created_at?: string;
   updated_at?: string;
   auths?: Array<UserAuth> | null;
 }
+
+export const UserKindEnum = {
+  Human: "human",
+  Service: "service",
+} as const;
+
+export type UserKindEnum = (typeof UserKindEnum)[keyof typeof UserKindEnum];

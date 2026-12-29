@@ -12,6 +12,12 @@
  * Do not edit the class manually.
  */
 
-export interface RedirectAuthRequest {
-  token: string;
-}
+// May contain unused imports in some cases
+// @ts-ignore
+import type { AccessToken } from "./access-token";
+
+/**
+ * @type AccessTokenCreated
+ * An access token including its secret, which is never shown again
+ */
+export type AccessTokenCreated = AccessToken;

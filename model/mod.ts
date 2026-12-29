@@ -20,6 +20,9 @@ import type { ModAvatar } from "./mod-avatar";
  * Model to represent mod
  */
 export interface Mod {
+  /**
+   * A ULID
+   */
   id?: string;
   avatar?: ModAvatar;
   slug?: string | null;

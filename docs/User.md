@@ -6,7 +6,7 @@ Model to represent user
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **string** |  | [optional] [default to undefined]
+**id** | **string** | A ULID | [optional] [default to undefined]
 **username** | **string** |  | [optional] [default to undefined]
 **password** | **string** |  | [optional] [default to undefined]
 **email** | **string** |  | [optional] [default to undefined]
@@ -14,6 +14,7 @@ Name | Type | Description | Notes
 **profile** | **string** |  | [optional] [default to undefined]
 **admin** | **boolean** |  | [optional] [default to undefined]
 **active** | **boolean** |  | [optional] [default to undefined]
+**kind** | **string** |  | [optional] [readonly] [default to undefined]
 **created_at** | **string** |  | [optional] [readonly] [default to undefined]
 **updated_at** | **string** |  | [optional] [readonly] [default to undefined]
 **auths** | [**Array&lt;UserAuth&gt;**](UserAuth.md) |  | [optional] [readonly] [default to undefined]
@@ -32,6 +33,7 @@ const instance: User = {
     profile,
     admin,
     active,
+    kind,
     created_at,
     updated_at,
     auths,

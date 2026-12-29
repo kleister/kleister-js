@@ -12,6 +12,7 @@
  * Do not edit the class manually.
  */
 
+export * from "./api/admin-api";
 export * from "./api/auth-api";
 export * from "./api/fabric-api";
 export * from "./api/forge-api";
@@ -22,4 +23,5 @@ export * from "./api/neoforge-api";
 export * from "./api/pack-api";
 export * from "./api/profile-api";
 export * from "./api/quilt-api";
+export * from "./api/service-account-api";
 export * from "./api/user-api";

@@ -16,6 +16,9 @@
  * Model to represent neoforge
  */
 export interface Neoforge {
+  /**
+   * A ULID
+   */
   id?: string;
   name?: string | null;
   created_at?: string;

@@ -29,6 +29,9 @@ import type { UserPack } from "./user-pack";
  * Model to represent profile
  */
 export interface Profile {
+  /**
+   * A ULID
+   */
   id?: string;
   username?: string | null;
   password?: string | null;

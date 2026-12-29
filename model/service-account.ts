@@ -13,11 +13,16 @@
  */
 
 /**
- * Model to represent auth provider
+ * A non-interactive user for automation
  */
-export interface Provider {
-  name?: string;
-  driver?: string;
-  display?: string;
-  icon?: string;
+export interface ServiceAccount {
+  /**
+   * A ULID
+   */
+  id: string;
+  username: string;
+  fullname?: string;
+  active: boolean;
+  created_at?: string;
+  updated_at?: string;
 }

@@ -6,7 +6,7 @@ Model to represent minecraft
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **string** |  | [optional] [readonly] [default to undefined]
+**id** | **string** | A ULID | [optional] [readonly] [default to undefined]
 **name** | **string** |  | [optional] [default to undefined]
 **type** | **string** |  | [optional] [default to undefined]
 **created_at** | **string** |  | [optional] [readonly] [default to undefined]

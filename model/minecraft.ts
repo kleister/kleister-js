@@ -16,6 +16,9 @@
  * Model to represent minecraft
  */
 export interface Minecraft {
+  /**
+   * A ULID
+   */
   id?: string;
   name?: string | null;
   type?: string | null;

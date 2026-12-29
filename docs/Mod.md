@@ -6,7 +6,7 @@ Model to represent mod
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**id** | **string** |  | [optional] [readonly] [default to undefined]
+**id** | **string** | A ULID | [optional] [readonly] [default to undefined]
 **avatar** | [**ModAvatar**](ModAvatar.md) |  | [optional] [default to undefined]
 **slug** | **string** |  | [optional] [default to undefined]
 **name** | **string** |  | [optional] [default to undefined]
